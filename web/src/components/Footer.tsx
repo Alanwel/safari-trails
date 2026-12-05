@@ -163,7 +163,7 @@ export function Footer() {
             >
               Wikimedia Commons
             </a>
-            , used under Creative Commons licences. developed with 😘 
+            , used under Creative Commons licences. developed by allan
           </p>
         </div>
       </div>
